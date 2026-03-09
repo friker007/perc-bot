@@ -1,0 +1,9 @@
+/node_modules
+/package-lock.json
+/server/database.sqlite
+/server/node_modules
+/dashboard/node_modules
+/server/.env
+/server/uploads
+.env.example
+.env

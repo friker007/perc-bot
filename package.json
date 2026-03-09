@@ -1,0 +1,15 @@
+{
+    "name": "perc-bot-root",
+    "version": "1.0.0",
+    "description": "Root for PERCOCET® Bot and Dashboard",
+    "scripts": {
+        "dev": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix dashboard\"",
+        "start": "cd server && npm start",
+        "build": "npm install && npm install --prefix server && npm install --prefix dashboard && npm run build --prefix dashboard",
+        "install-all": "npm install && npm install --prefix server && npm install --prefix dashboard",
+        "readyNrun": "npm run build && npm run start"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
